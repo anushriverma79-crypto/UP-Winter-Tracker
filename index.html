@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>UP Winter & Commute Tracker</title>
+  <meta name="description" content="Live Uttar Pradesh winter and commute tracker featuring real-time temperature, fog visibility, district school holiday notices, and citizen road delay reports." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>❄️ UP Winter & Commute Board</h1>
+      <div class="controls">
+        <select id="districtSelect" onchange="renderDashboard()">
+          <option value="lucknow">Lucknow</option>
+          <option value="kanpur">Kanpur Nagar</option>
+          <option value="prayagraj">Prayagraj</option>
+          <option value="varanasi">Varanasi</option>
+          <option value="agra">Agra</option>
+          <option value="meerut">Meerut</option>
+          <option value="ghaziabad">Ghaziabad</option>
+          <option value="noida">Gautam Buddha Nagar (Noida)</option>
+          <option value="gorakhpur">Gorakhpur</option>
+          <option value="bareilly">Bareilly</option>
+          <option value="sitapur">Sitapur</option>
+          <option value="lakhimpur">Lakhimpur Kheri</option>
+          <option value="ayodhya">Ayodhya</option>
+          <option value="jhansi">Jhansi</option>
+          <option value="aligarh">Aligarh</option>
+          <option value="moradabad">Moradabad</option>
+        </select>
+        <!-- Paste your shortened Google Form link inside href below -->
+        <a id="reportLink" class="report-btn" href="PASTE_YOUR_GOOGLE_FORM_LINK_HERE" target="_blank">+ Report Fog / Delay</a>
+      </div>
+    </header>
+
+    <div class="sub-bar" id="lastUpdated">Updating live feed...</div>
+
+    <div class="grid" id="statusGrid"></div>
+
+    <div class="feed">
+      <h2 style="margin-top:0; font-size:1.1rem;">Latest Verified Notices</h2>
+      <div id="noticeFeed"></div>
+    </div>
+
+    <div class="feed">
+      <h2 style="margin-top:0; font-size:1.1rem;">Commuter & Citizen Reports</h2>
+      <div id="communityFeed"></div>
+    </div>
+  </div>
+
+  <script src="logic.js"defer></script>
+</body>
+</html>
